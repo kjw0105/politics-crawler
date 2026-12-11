@@ -9,3 +9,12 @@ __pycache__/
 *.pyc
 
 .venv/
+
+# Local credentials and collection outputs
+.env.*
+!.env.example
+/candidates.csv
+/candidates_sampled.csv
+/matched_videos.csv
+/matched_comments.csv
+/progress_videos.csv
